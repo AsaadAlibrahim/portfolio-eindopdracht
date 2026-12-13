@@ -1,0 +1,37 @@
+    #old-projects section {
+        display: none;
+    }
+
+    #old-projects section:first-of-type {
+        display: block;
+    }
+
+    #old-projects:has(section:target) section {
+        display: none;
+    }
+
+    #old-projects:has(section:target) section:target {
+        display: block;
+    }
+
+    body {
+    font-family: Arial, sans-serif;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 767px) {
+    header nav ul {
+        gap: 12px;
+    }
+}
+
+

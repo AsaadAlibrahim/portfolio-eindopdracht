@@ -1,0 +1,44 @@
+[
+     {
+        "titel": "Besturingssystemen",
+        "samenvatting": "Windows, Linux en het beheren van besturingssystemen.",
+        "afbeelding": "assets/images/besturingssystemen.webp",
+        "alt": "Windows en Linux",
+        "link": "project-besturingssystemen.html"
+    },
+    {
+        "titel": "Datacom en Netwerken",
+        "samenvatting": "IP-adressen, routers, switches en Cisco Packet Tracer.",
+        "afbeelding": "assets/images/netwerken.webp",
+        "alt": "Computernetwerken",
+        "link": "project-datacom.html"
+    } ,
+    {  
+        "titel": "Serverbeheer",
+        "samenvatting": "Windows Server, Active Directory en DNS.",
+        "afbeelding": "assets/images/serverbeheer.webp",
+        "alt": "Serverbeheer",
+        "link": "project-serverbeheer.html"
+    },
+    {
+        "titel": "Scripting",
+        "samenvatting": "Programmeren en automatiseren met Python en PowerShell.",
+        "afbeelding": "assets/images/scripting.webp",
+        "alt": "Scripting",
+        "link": "project-scripting.html"
+    },
+    {
+        "titel": "Webtechnologie",
+        "samenvatting": "Websites ontwerpen met HTML, CSS en Tailwind CSS.",
+        "afbeelding": "assets/images/webtechnologie.webp",
+        "alt": "Webtechnologie",
+        "link": "project-webtechnologie.html"
+    },
+    {
+        "titel": "Cybersecurity",
+        "samenvatting": "Digitale beveiliging, firewalls en netwerkbeveiliging.",
+        "afbeelding": "assets/images/cybersecurity.webp",
+        "alt": "Cybersecurity",
+        "link": "project-cybersecurity.html"
+     }  
+]
